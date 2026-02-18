@@ -1,0 +1,2 @@
+1. Create LLM API key: Referencing Grok's API as it offers a free tier access
+    Grok API console: https://console.x.ai/team/5638ee99-c323-4ae3-91e8-25f680b88cdc/api-keys/create
